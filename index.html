@@ -1,0 +1,113 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>MuscleLab | La Ciencia del Crecimiento Muscular</title>
+    <style>
+        /* Variables y Reseteo */
+        :root {
+            --primary: #00e5ff; /* Azul neón estilo laboratorio */
+            --dark: #121212;
+            --gray: #2a2a2a;
+            --text: #f4f4f4;
+        }
+        * { box-sizing: border-box; }
+        body { 
+            margin: 0; 
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif; 
+            background-color: var(--dark); 
+            color: var(--text); 
+            line-height: 1.6;
+        }
+        a { text-decoration: none; color: var(--text); }
+        
+        /* Barra de Navegación */
+        header { 
+            display: flex; 
+            justify-content: space-between; 
+            padding: 20px 5% ; 
+            background-color: var(--gray); 
+            align-items: center; 
+            position: sticky;
+            top: 0;
+            z-index: 100;
+        }
+        .logo { font-size: 28px; font-weight: 900; color: var(--text); letter-spacing: 1px;}
+        .logo span { color: var(--primary); }
+        .nav-links a { margin-left: 25px; font-weight: 500; transition: color 0.3s; font-size: 1rem;}
+        .nav-links a:hover { color: var(--primary); }
+        
+        /* Sección Hero */
+        .hero { 
+            text-align: center; 
+            padding: 120px 20px; 
+            background: linear-gradient(rgba(18,18,18,0.85), rgba(18,18,18,0.95)), url('https://images.unsplash.com/photo-1534438327276-14e5300c3a48?ixlib=rb-1.2.1&auto=format&fit=crop&w=1920&q=80') center/cover; 
+        }
+        .hero h1 { font-size: 3.5rem; margin-bottom: 15px; line-height: 1.1; }
+        .hero h1 span { color: var(--primary); }
+        .hero p { font-size: 1.25rem; max-width: 700px; margin: 0 auto 40px auto; color: #d1d1d1; }
+        .btn { 
+            padding: 15px 35px; 
+            background-color: var(--primary); 
+            color: var(--dark); 
+            font-size: 1.1rem; 
+            font-weight: bold; 
+            border-radius: 4px; 
+            border: none; 
+            cursor: pointer; 
+            transition: transform 0.2s, box-shadow 0.2s; 
+            display: inline-block;
+        }
+        .btn:hover { 
+            transform: translateY(-3px); 
+            box-shadow: 0 10px 20px rgba(0, 229, 255, 0.2);
+        }
+
+        /* Secciones de Contenido */
+        .section-title { text-align: center; font-size: 2.5rem; margin: 60px 0 30px; }
+        
+        /* Tarjetas de Temas */
+        .features { 
+            display: flex; 
+            justify-content: center; 
+            gap: 30px; 
+            padding: 20px 5%; 
+            flex-wrap: wrap; 
+        }
+        .card { 
+            background-color: var(--gray); 
+            padding: 40px 30px; 
+            border-radius: 8px; 
+            width: 320px; 
+            text-align: center; 
+            border-top: 4px solid var(--primary);
+            transition: transform 0.3s;
+        }
+        .card:hover { transform: translateY(-10px); }
+        .card h3 { margin-top: 0; font-size: 1.5rem; color: var(--primary); }
+        .card p { color: #b3b3b3; font-size: 0.95rem;}
+        
+        /* Últimos Artículos (Mockup) */
+        .blog-preview { background-color: #1a1a1a; padding: 60px 5%; }
+        .articles-grid { display: flex; justify-content: center; gap: 20px; flex-wrap: wrap;}
+        .article { background-color: var(--dark); padding: 20px; border-radius: 8px; width: 400px; border: 1px solid #333;}
+        .article h4 { font-size: 1.2rem; margin: 10px 0; }
+        .article a { color: var(--primary); font-weight: bold; font-size: 0.9rem;}
+
+        /* Newsletter (Captación de Leads) */
+        .newsletter { 
+            text-align: center; 
+            padding: 80px 20px; 
+            background-color: var(--primary); 
+            color: var(--dark); 
+        }
+        .newsletter h2 { margin-top: 0; font-size: 2.5rem; }
+        .newsletter p { font-size: 1.1rem; max-width: 600px; margin: 0 auto 30px auto; font-weight: 500;}
+        .form-group { display: flex; justify-content: center; gap: 10px; flex-wrap: wrap;}
+        .newsletter input[type="email"] { 
+            padding: 15px 20px; 
+            width: 350px; 
+            border: none; 
+            border-radius: 4px; 
+            font-size: 1rem;
